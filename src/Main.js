@@ -57,7 +57,10 @@ function processRow_(sheet, row) {
 
     checkArticleQuality_(row, article);
 
-    writeResult_(sheet, row, article.title, postResult.url, article.content.length);
+    writeResult_(
+      sheet, row, article.title, postResult.url, article.content.length,
+      article.metaDescription, article.content
+    );
     setStatus_(sheet, row, postResult.status === 'posted' ? STATUS.POSTED : STATUS.GENERATED);
   } catch (e) {
     Logger.log('行' + row + 'の処理中にエラー: ' + e.message);

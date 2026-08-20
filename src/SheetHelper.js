@@ -34,8 +34,10 @@ function setStatus_(sheet, row, status) {
   SpreadsheetApp.flush(); // 途中経過をすぐ反映（失敗時にどこまで進んだか分かるように）
 }
 
-function writeResult_(sheet, row, title, wpUrl, charCount) {
+function writeResult_(sheet, row, title, wpUrl, charCount, metaDescription, content) {
   sheet.getRange(row, COLUMNS.TITLE).setValue(title);
   sheet.getRange(row, COLUMNS.WP_URL).setValue(wpUrl);
   sheet.getRange(row, COLUMNS.CHAR_COUNT).setValue(charCount);
+  sheet.getRange(row, COLUMNS.META_DESCRIPTION).setValue(metaDescription);
+  sheet.getRange(row, COLUMNS.CONTENT).setValue(content);
 }

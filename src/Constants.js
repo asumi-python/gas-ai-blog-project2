@@ -10,6 +10,8 @@ var COLUMNS = {
   TITLE: 4,        // D: タイトル
   WP_URL: 5,       // E: WordPress URL
   CHAR_COUNT: 6,   // F: 文字数（QA用。人間が2,000〜3,000字の目安と見比べるための自動記録）
+  META_DESCRIPTION: 7, // G: メタディスクリプション
+  CONTENT: 8,      // H: 本文（WordPress未接続時はここまで書き出せば納品要件を満たす）
 };
 
 var HEADER_ROW = 1; // 1行目はヘッダーなので処理対象外
